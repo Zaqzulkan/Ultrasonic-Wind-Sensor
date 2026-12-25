@@ -45,7 +45,7 @@ For a XIAO ESP32S3, add `-e seeed_xiao_esp32s3` to the first command.
 
 1. Measure the voltage on CN1 and put it in `SUPPLY_MILLIVOLTS` in `src/settings.h`.
 2. Open the serial monitor at 115200 and turn R4 until REC1 and REC2 are both near 90 degrees.
-3. Cover the sensor so the air is still, then send `z`. It saves the zero in flash, so you only do this once.
+3. Cover the sensor so the air is still, then send `z`. The zero is saved in flash, so it is still there after a restart.
 4. Point a fan from the middle towards REC1. The REC1 number should go up. If it goes down, change `SLOPE_REC1` to -1. Do the same for REC2.
 
 After that it prints about two lines per second. For example, 3 m/s straight from REC_N, with a zero of 90 degrees, looks like this:
