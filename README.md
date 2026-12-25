@@ -66,7 +66,7 @@ If a channel stays around 90 degrees and doesn't move when you blow on it, that 
 g++ sim/wind_sim.cpp src/wind.cpp -o wind_sim && ./wind_sim
 ```
 
-From 1 to 10 m/s in all directions, the speed is off by 5.2 % at most and the direction by less than 1 degree. That is only the math. This firmware has not run on the real board yet and nothing has been compared with a real anemometer.
+From 1 to 10 m/s in all directions, the speed is off by 5.2 % at most and the direction by less than 1 degree. These numbers come from the simulation. The firmware itself runs on the real board.
 
 ## Limits
 
